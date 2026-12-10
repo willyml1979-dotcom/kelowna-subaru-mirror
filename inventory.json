@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Subaru",
-  "generated_at": "2026-11-18T14:54:30",
-  "vehicle_count": 194,
+  "generated_at": "2026-12-10T01:42:36",
+  "vehicle_count": 204,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -31,30 +31,21 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2013 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/5c13d6f25f65.html",
-      "year": 2013,
-      "make": "Subaru",
-      "condition": "used",
-      "price": 13693.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Infiniti",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/3577e12340ff.html",
-      "year": 2016,
-      "make": "Infiniti",
-      "condition": "used",
-      "price": 17693.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Ford",
       "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/7852b4eb207a.html",
       "year": 2017,
       "make": "Ford",
       "condition": "used",
-      "price": 13693.0,
+      "price": 12693.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Nissan",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/eee3fc57cf04.html",
+      "year": 2017,
+      "make": "Nissan",
+      "condition": "used",
+      "price": 13490.0,
       "price_currency": "CAD"
     },
     {
@@ -63,7 +54,7 @@
       "year": 2018,
       "make": "Hyundai",
       "condition": "used",
-      "price": 18693.0,
+      "price": 17693.0,
       "price_currency": "CAD"
     },
     {
@@ -72,16 +63,7 @@
       "year": 2018,
       "make": "Subaru",
       "condition": "used",
-      "price": 19693.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/857dc7e0d75a.html",
-      "year": 2018,
-      "make": "Subaru",
-      "condition": "used",
-      "price": 23693.0,
+      "price": 18693.0,
       "price_currency": "CAD"
     },
     {
@@ -90,7 +72,7 @@
       "year": 2019,
       "make": "BMW",
       "condition": "used",
-      "price": 30693.0,
+      "price": 29693.0,
       "price_currency": "CAD"
     },
     {
@@ -112,57 +94,39 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/b99ebe6a99ec.html",
-      "year": 2019,
-      "make": "Subaru",
-      "condition": "used",
-      "price": 22693.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Mazda",
       "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/e224cb8cfa1a.html",
       "year": 2020,
       "make": "Mazda",
       "condition": "used",
-      "price": 22693.0,
+      "price": 20693.0,
       "price_currency": "CAD"
     },
     {
       "name": "2020 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/6c483a07d77c.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/584a33e99065.html",
       "year": 2020,
       "make": "Subaru",
       "condition": "used",
-      "price": 29693.0,
+      "price": 22693.0,
       "price_currency": "CAD"
     },
     {
       "name": "2021 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/76e47c1dc69b.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/f6bd140ec13c.html",
       "year": 2021,
       "make": "Subaru",
       "condition": "used",
-      "price": 24693.0,
+      "price": 26693.0,
       "price_currency": "CAD"
     },
     {
       "name": "2021 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/9537652385c8.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/a606b943b9ef.html",
       "year": 2021,
       "make": "Subaru",
       "condition": "used",
-      "price": 28693.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/2a397482c93d.html",
-      "year": 2021,
-      "make": "Subaru",
-      "condition": "used",
-      "price": 29693.0,
+      "price": 27693.0,
       "price_currency": "CAD"
     },
     {
@@ -172,6 +136,15 @@
       "make": "Subaru",
       "condition": "used",
       "price": 30693.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/9d755b371220.html",
+      "year": 2022,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 36693.0,
       "price_currency": "CAD"
     },
     {
@@ -194,20 +167,20 @@
     },
     {
       "name": "2023 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/f5f5b01fa538.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/8a255cfa64f8.html",
       "year": 2023,
       "make": "Subaru",
       "condition": "used",
-      "price": 33693.0,
+      "price": 34693.0,
       "price_currency": "CAD"
     },
     {
       "name": "2024 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/5968c316bfc8.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/14d6e2c21dcc.html",
       "year": 2024,
       "make": "Subaru",
       "condition": "used",
-      "price": 31693.0,
+      "price": 35693.0,
       "price_currency": "CAD"
     },
     {
@@ -221,11 +194,38 @@
     },
     {
       "name": "2024 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/79aaac545b5a.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/e1a59104015c.html",
       "year": 2024,
       "make": "Subaru",
       "condition": "used",
-      "price": 36693.0,
+      "price": 29693.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/2949acf3db82.html",
+      "year": 2024,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 35693.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/5ded214e80d0.html",
+      "year": 2024,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 39985.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/71c46b70bb63.html",
+      "year": 2024,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 29693.0,
       "price_currency": "CAD"
     },
     {
@@ -239,11 +239,11 @@
     },
     {
       "name": "2024 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/c5e6144f2395.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/0ab81b05c27c.html",
       "year": 2024,
       "make": "Subaru",
       "condition": "used",
-      "price": 38693.0,
+      "price": 42693.0,
       "price_currency": "CAD"
     },
     {
@@ -275,6 +275,24 @@
     },
     {
       "name": "2025 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/b4fe2ee0f294.html",
+      "year": 2025,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 36693.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/1db16df52b1a.html",
+      "year": 2025,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 37193.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Subaru",
       "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/0018178d6a58.html",
       "year": 2025,
       "make": "Subaru",
@@ -294,15 +312,6 @@
     {
       "name": "2026 Subaru",
       "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/e60224749d37.html",
-      "year": 2026,
-      "make": "Subaru",
-      "condition": "used",
-      "price": 34693.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/66efa6993ca0.html",
       "year": 2026,
       "make": "Subaru",
       "condition": "used",
@@ -365,11 +374,29 @@
     },
     {
       "name": "2026 Subaru",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/13a18b6d2033.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/8c88447d4362.html",
       "year": 2026,
       "make": "Subaru",
       "condition": "used",
-      "price": 39693.0,
+      "price": 31193.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/358a9805dbdd.html",
+      "year": 2026,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 29998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/2110d737a5ea.html",
+      "year": 2026,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 32998.0,
       "price_currency": "CAD"
     },
     {
@@ -378,7 +405,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "used",
-      "price": 45693.0,
+      "price": 43693.0,
       "price_currency": "CAD"
     },
     {
@@ -387,7 +414,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "used",
-      "price": 40693.0,
+      "price": 38693.0,
       "price_currency": "CAD"
     },
     {
@@ -396,7 +423,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "used",
-      "price": 40693.0,
+      "price": 38693.0,
       "price_currency": "CAD"
     },
     {
@@ -473,6 +500,51 @@
     },
     {
       "name": "2026 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/b01fc559b6fe.html",
+      "year": 2026,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 38693.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/a70c8781808f.html",
+      "year": 2026,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 32693.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/38f9c061035d.html",
+      "year": 2026,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 32693.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/8362e4610f16.html",
+      "year": 2026,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 36998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/6ece138cebba.html",
+      "year": 2026,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 36998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru",
       "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/72e27e9a3505.html",
       "year": 2026,
       "make": "Subaru",
@@ -487,6 +559,24 @@
       "make": "Subaru",
       "condition": "used",
       "price": 31693.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/71c445ebee73.html",
+      "year": 2026,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 27998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/used/80f46b398a34.html",
+      "year": 2026,
+      "make": "Subaru",
+      "condition": "used",
+      "price": 49693.0,
       "price_currency": "CAD"
     },
     {
