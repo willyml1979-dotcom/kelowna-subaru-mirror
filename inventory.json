@@ -1,6 +1,6 @@
 {
   "dealership": "Kelowna Subaru",
-  "generated_at": "2026-12-10T02:56:28",
+  "generated_at": "2026-12-11T00:14:18",
   "vehicle_count": 221,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -83,7 +83,7 @@
       "year": 2019,
       "make": "Subaru",
       "condition": "used",
-      "price": 27693.0,
+      "price": 25693.0,
       "price_currency": "CAD"
     },
     {
@@ -425,7 +425,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "used",
-      "price": 40693.0,
+      "price": 38693.0,
       "price_currency": "CAD"
     },
     {
@@ -434,7 +434,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "used",
-      "price": 40693.0,
+      "price": 38693.0,
       "price_currency": "CAD"
     },
     {
@@ -443,7 +443,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "used",
-      "price": 45693.0,
+      "price": 43693.0,
       "price_currency": "CAD"
     },
     {
