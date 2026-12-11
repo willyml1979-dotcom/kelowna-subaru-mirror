@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Subaru",
-  "generated_at": "2026-12-11T00:14:18",
-  "vehicle_count": 221,
+  "generated_at": "2026-12-11T00:21:56",
+  "vehicle_count": 224,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1109,7 +1109,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 44527.0,
+      "price": 43777.0,
       "price_currency": "CAD"
     },
     {
@@ -1119,7 +1119,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 40527.0,
+      "price": 39777.0,
       "price_currency": "CAD"
     },
     {
@@ -1129,7 +1129,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 43027.0,
+      "price": 42277.0,
       "price_currency": "CAD"
     },
     {
@@ -1139,7 +1139,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 40527.0,
+      "price": 39777.0,
       "price_currency": "CAD"
     },
     {
@@ -1149,7 +1149,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 40527.0,
+      "price": 39777.0,
       "price_currency": "CAD"
     },
     {
@@ -1159,7 +1159,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 43027.0,
+      "price": 42277.0,
       "price_currency": "CAD"
     },
     {
@@ -1169,7 +1169,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 43027.0,
+      "price": 42277.0,
       "price_currency": "CAD"
     },
     {
@@ -1179,7 +1179,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 40527.0,
+      "price": 39777.0,
       "price_currency": "CAD"
     },
     {
@@ -1189,7 +1189,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 40527.0,
+      "price": 39777.0,
       "price_currency": "CAD"
     },
     {
@@ -1199,7 +1199,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 44527.0,
+      "price": 43777.0,
       "price_currency": "CAD"
     },
     {
@@ -1209,7 +1209,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 40527.0,
+      "price": 39777.0,
       "price_currency": "CAD"
     },
     {
@@ -1219,7 +1219,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 40527.0,
+      "price": 39777.0,
       "price_currency": "CAD"
     },
     {
@@ -1229,7 +1229,7 @@
       "year": 2026,
       "make": "Subaru",
       "condition": "new",
-      "price": 40527.0,
+      "price": 39777.0,
       "price_currency": "CAD"
     },
     {
@@ -1380,6 +1380,26 @@
       "make": "Subaru",
       "condition": "new",
       "price": 42277.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru",
+      "vin": "JF2SLDTC6TH484115",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/new/4f1270c518a9.html",
+      "year": 2026,
+      "make": "Subaru",
+      "condition": "new",
+      "price": 46277.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru",
+      "vin": "JF2SLDDC0TH484190",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/new/b8ebc8bca049.html",
+      "year": 2026,
+      "make": "Subaru",
+      "condition": "new",
+      "price": 39777.0,
       "price_currency": "CAD"
     },
     {
@@ -2150,6 +2170,16 @@
       "make": "Subaru",
       "condition": "new",
       "price": 53127.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru",
+      "vin": "JTMABABE9VJ040270",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-subaru-mirror/new/c7768063d54a.html",
+      "year": 2027,
+      "make": "Subaru",
+      "condition": "new",
+      "price": 43663.0,
       "price_currency": "CAD"
     }
   ]
